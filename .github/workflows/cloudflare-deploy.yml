@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   deploy:
-    uses: yearn/yearn-gha/.github/workflows/cloudflare-deploy.yml@98064cbbea45a15fd4746c43d4476d47bda3c2f8
+    uses: yearn/yearn-gha/.github/workflows/cloudflare-deploy-simple.yml@c5a89152ba13397c42f86e3db239358a1a08632d
     with:
       project: yearn-press-kit
       sync-secrets: false
